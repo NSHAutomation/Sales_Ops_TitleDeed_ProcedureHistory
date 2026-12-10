@@ -6,8 +6,8 @@
 	  "BCCMail":"automation@nshama.ae",
 	  "InputFolderPath":"C:\\Users\\NSH-BOT\\Desktop\\Processes\\Sales OPS\\SalesOps-TD\\Input\\",
 	  "OutputFolderPath":"C:\\Users\\NSH-BOT\\Desktop\\Processes\\Sales OPS\\SalesOps-TD\\Output\\",
-	  "CaseStatusColumnIndex":"AA",
-	  "ProcedureNumberColumnIndex":"Z",
+	  "CaseStatusColumnIndex":"AB",
+	  "ProcedureNumberColumnIndex":"AA",
 	  "SFUsername":"Automation@nshama.ae",
 	  "SFPassword":"Harshith@1188"
   },
